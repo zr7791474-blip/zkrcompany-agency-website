@@ -1,0 +1,12 @@
+# robots.txt for ZKRCompany
+# https://zkrcompany.com/robots.txt
+
+User-agent: *
+Disallow: /backend/
+Disallow: /sql/
+Disallow: /login.html
+Disallow: /success.html
+
+Allow: /
+
+Sitemap: https://zkrcompany.com/sitemap.xml

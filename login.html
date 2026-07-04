@@ -1,52 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Admin Login | ZKRCompany</title>
-
-<link rel="stylesheet" href="assets/css/style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login | ZKRCompany</title>
+  <meta name="description" content="Secure admin login for ZKRCompany.">
+  <link rel="icon" type="image/jpeg" href="public/zkr.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
+<body class="login-body">
 
-<section class="hero">
-
-    <div class="hero-content">
-
-        <form
-            action="backend/login.php"
-            method="POST"
-            class="contact-form"
-        >
-
-            <h2>Admin Login</h2>
-
-            <input
-                type="text"
-                name="username"
-                placeholder="Username"
-                required
-            >
-
-            <input
-                type="password"
-                name="password"
-                placeholder="Password"
-                required
-            >
-
-            <button class="btn" type="submit">
-                Login
-            </button>
-
-        </form>
-
+  <div class="login-container">
+    <div class="login-card reveal">
+      <img src="public/zkr.jpg" alt="ZKRCompany Logo" class="login-logo">
+      <h1>Welcome Back</h1>
+      <p>Sign in to access your admin dashboard.</p>
+      
+      <form action="backend/login.php" method="POST" class="login-form">
+        <div class="input-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="Enter your username" required>
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required>
+        </div>
+        <div class="form-options">
+          <label class="checkbox-label">
+            <input type="checkbox" name="remember">
+            <span>Remember me</span>
+          </label>
+          <a href="#" class="forgot-link">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn btn-full">Sign In</button>
+      </form>
     </div>
+  </div>
 
-</section>
-
+<script src="assets/js/main.js"></script>
 </body>
 </html>
